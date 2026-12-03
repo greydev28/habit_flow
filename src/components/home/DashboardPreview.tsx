@@ -71,49 +71,53 @@ export default function DashboardPreview() {
           <div className="grid md:grid-cols-[190px_1fr]">
 
             {/* Sidebar */}
-            <aside className="hidden border-r border-slate-100 p-5 dark:border-slate-800 md:block">
-              <div className="mb-10 font-extrabold text-slate-800 dark:text-white">
-                <img src={logo} alt="HabitFlow" className="h-8 w-8" />
-                <span>HabitFlowz</span>
-              </div>
+           {/* Sidebar */}
+<aside className="hidden h-full flex-col border-r border-slate-100 p-5 dark:border-slate-800 md:flex">
 
-              <div className="space-y-4 text-xs font-semibold">
-                <div className="flex items-center gap-3 rounded-lg bg-blue-50 px-3 py-2.5 text-blue-900 dark:bg-blue-950 dark:text-blue-300">
-                  <BarChart3 size={16} />
-                  Dashboard
-                </div>
+  <div className="mb-10 font-extrabold text-slate-800 dark:text-white">
+    <img src={logo} alt="HabitFlow" className="h-8 w-8" />
+    <span>HabitFlow</span>
+  </div>
 
-                <div className="flex items-center gap-3 px-3 text-slate-500 dark:text-slate-400">
-                  <CheckCircle2 size={16} />
-                  My habits
-                </div>
+  <div className="space-y-4 text-xs font-semibold">
+    <div className="flex items-center gap-3 rounded-lg bg-blue-50 px-3 py-2.5 text-blue-900 dark:bg-blue-950 dark:text-blue-300">
+      <BarChart3 size={16} />
+      Dashboard
+    </div>
 
-                <div className="flex items-center gap-3 px-3 text-slate-500 dark:text-slate-400">
-                  <TrendingUp size={16} />
-                  Analytics
-                </div>
+    <div className="flex items-center gap-3 px-3 text-slate-500 dark:text-slate-400">
+      <CheckCircle2 size={16} />
+      My habits
+    </div>
 
-                <div className="flex items-center gap-3 px-3 text-slate-500 dark:text-slate-400">
-                  <CalendarDays size={16} />
-                  Calendar
-                </div>
-              </div>
+    <div className="flex items-center gap-3 px-3 text-slate-500 dark:text-slate-400">
+      <TrendingUp size={16} />
+      Analytics
+    </div>
 
-              <div className="mt-20 flex items-center gap-2">
-                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-900 text-xs font-bold text-white">
-                  M
-                </div>
-                <div>
-                  <p className="text-xs font-bold text-slate-800 dark:text-white">
-                    Maya Lee
-                  </p>
-                  <p className="text-[10px] text-slate-400">
-                    Free plan
-                  </p>
-                </div>
-              </div>
-            </aside>
+    <div className="flex items-center gap-3 px-3 text-slate-500 dark:text-slate-400">
+      <CalendarDays size={16} />
+      Calendar
+    </div>
+  </div>
 
+  {/* Profile pinned to bottom */}
+  <div className="mt-auto flex items-center gap-2 pt-6">
+    <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-900 text-xs font-bold text-white">
+      M
+    </div>
+
+    <div>
+      <p className="text-xs font-bold text-slate-800 dark:text-white">
+        Maya Lee
+      </p>
+      <p className="text-[10px] text-slate-400">
+        Free plan
+      </p>
+    </div>
+  </div>
+
+</aside>
             {/* Dashboard content */}
             <main className="min-w-0 p-5 sm:p-8">
 

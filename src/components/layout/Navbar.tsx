@@ -73,7 +73,7 @@ export default function Navbar() {
           </a>
 
           <a
-            href="/onboarding"
+            href="/SignUpPage"
             className="rounded-full bg-blue-950 px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-800"
           >
             Get Started Free
